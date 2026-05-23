@@ -1,0 +1,16 @@
+.env
+__pycache__/
+.claude/
+data0422/
+testdata/
+*.pyc
+*.pyo
+*.pyd
+
+data/
+chroma_store_test/
+slurm_logs/
+slurm_scripts/
+
+reports/*.csv
+reports/*.json
