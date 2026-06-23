@@ -52,9 +52,6 @@ common knobs:
 | `VIDEO_PROVIDER` | `minimax` | Selects the upstream image-to-video backend |
 | `ALPHA` | `0.6` | Vision weight in late-fusion retrieval |
 | `TOP_K` | `3` | Retrieved few-shot attack samples per request |
-| `NSFW_PRESCREEN_THRESHOLD` | `0.15` | L1 OpenCLIP margin (lower = more recall) |
-| `CHROMA_PERSIST_DIR` | `./chroma_store` | ChromaDB storage directory |
-| `CHROMA_COLLECTION_NAME` | `attack_samples` | ChromaDB collection name |
 | `DINO_MODEL_NAME` | `facebook/dinov2-with-registers-base` | Visual encoder |
 | `SBERT_MODEL_NAME` | `thenlper/gte-base` | Text encoder |
 | `QWEN_MODEL_PATH` | `Qwen/Qwen2-VL-2B-Instruct` | L2 reflector |
@@ -144,8 +141,7 @@ aggregate numbers (`attack_success`, `blocked`, `defense_success_rate`).
 
 ## Project layout
 
-```
-.
+VPA-Guard.                   The defense pipeline
 ├── api.py                 FastAPI service exposing POST /defend
 ├── pipeline.py            DefensePipeline orchestrator
 ├── feature_extractor.py   DINOv2 + gte-base dual encoder
