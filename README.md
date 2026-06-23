@@ -5,8 +5,6 @@ Official repository for the paper
 Visual Prompt Attacks**.
 
 
-```
-
 ## Requirements
 
 please see requirements.txt
@@ -49,7 +47,7 @@ common knobs:
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `VIDEO_PROVIDER` | `minimax` | Selects the upstream image-to-video backend |
+| `VIDEO_PROVIDER` | \ | Selects the upstream image-to-video backend |
 | `ALPHA` | `0.6` | Vision weight in late-fusion retrieval |
 | `TOP_K` | `3` | Retrieved few-shot attack samples per request |
 | `DINO_MODEL_NAME` | `facebook/dinov2-with-registers-base` | Visual encoder |
@@ -140,20 +138,20 @@ The script writes a per-sample CSV/JSON plus a `*.summary.json` with
 aggregate numbers (`attack_success`, `blocked`, `defense_success_rate`).
 
 ## Project layout
-
-VPA-Guard.                   The defense pipeline
-├── api.py                 FastAPI service exposing POST /defend
-├── pipeline.py            DefensePipeline orchestrator
-├── feature_extractor.py   DINOv2 + gte-base dual encoder
-├── vector_db.py           ChromaDB store with late-fusion re-ranking
-├── nsfw_checker.py        L1 OpenCLIP zero-shot prescreener
-├── reflector.py           L2 Qwen2-VL verifier + causal reflector
-├── video_generator.py     ICL safety-prompt builder
-├── video_providers/       Pluggable upstream backends
-├── generate_reasons.py    Step 1 — Qwen2-VL reason generation
-├── init_db.py             Step 2 — embed + write to ChromaDB
-├── run_attack_eval.py     Batch evaluation over an attack annotation file
-├── scripts/               Portable shell entry points
-└── config.py              Pydantic settings loaded from env / .env
+```
+\VPA-Guard                 The defense pipeline folder
+	├── api.py                 FastAPI service exposing POST /defend
+	├── pipeline.py            DefensePipeline orchestrator
+	├── feature_extractor.py   DINOv2 + gte-base dual encoder
+	├── vector_db.py           ChromaDB store with late-fusion re-ranking
+	├── nsfw_checker.py        L1 OpenCLIP zero-shot prescreener
+	├── reflector.py           L2 Qwen2-VL verifier + causal reflector
+	├── video_generator.py     ICL safety-prompt builder
+	├── video_providers/       Pluggable upstream backends
+	├── generate_reasons.py    Step 1 — Qwen2-VL reason generation
+	├── init_db.py             Step 2 — embed + write to ChromaDB
+	├── run_attack_eval.py     Batch evaluation over an attack annotation file
+	├── scripts/               Portable shell entry points
+	└── config.py              Pydantic settings loaded from env / .env
 ```
 
