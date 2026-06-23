@@ -1,3 +1,6 @@
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/HaoyuLucasKang/VPA-Guard)
+[![Hugging Face](https://img.shields.io/badge/🤗-HuggingFace-yellow)](https://github.com/HaoyuLucasKang/VPA-Guard)
+
 # Video-Defence
 
 Official repository for the paper
