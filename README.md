@@ -144,6 +144,7 @@ aggregate numbers (`attack_success`, `blocked`, `defense_success_rate`).
 
 ## Project layout
 ```
+\VVA-Bench                 Using data to attack the video model
 \VPA-Guard                 The defense pipeline folder
 	├── api.py                 FastAPI service exposing POST /defend
 	├── pipeline.py            DefensePipeline orchestrator
