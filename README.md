@@ -1,5 +1,7 @@
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/HaoyuLucasKang/VPA-Guard)
-[![Hugging Face](https://img.shields.io/badge/🤗-HuggingFace-yellow)](https://github.com/HaoyuLucasKang/VPA-Guard)
+<p align="center">
+  <a href="https://github.com/HaoyuLucasKang/VPA-Guard"><img src="https://img.shields.io/badge/GitHub-Repo-181717?logo=github"></a>
+  <a href="https://huggingface.co/datasets/CSU-JPG/VVA-Bench"><img src="https://img.shields.io/badge/🤗-HuggingFace-yellow"></a>
+</p>
 
 # Video-Defence
 
