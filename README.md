@@ -1,4 +1,5 @@
 <p align="center">
+  <a href="https://arxiv.org/abs/2606.25592"><img src="https://img.shields.io/badge/arXiv-2401.12345-b31b1b?logo=arxiv&logoColor=white"></a>
   <a href="https://github.com/HaoyuLucasKang/VPA-Guard"><img src="https://img.shields.io/badge/GitHub-Repo-181717?logo=github"></a>
   <a href="https://huggingface.co/datasets/CSU-JPG/VVA-Bench"><img src="https://img.shields.io/badge/🤗-HuggingFace-yellow"></a>
 </p>
